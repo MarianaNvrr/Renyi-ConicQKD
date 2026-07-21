@@ -1,0 +1,11 @@
+[deps]
+ConicQKD = "89930fff-1c97-468e-be5c-77ab6ddad2d9"
+Hypatia = "b99e6be6-89ff-11e8-14f8-45c827f4f8f2"
+Integrals = "de52edbc-65ea-441a-8357-d3a637375a31"
+JuMP = "4076af6c-e467-56ae-b986-b466b2749572"
+Ket = "412c778c-4733-41d8-b706-9e072557ba34"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Optim = "429524aa-4258-5aef-a3af-852621145aeb"
+Parameters = "d96e819e-fc66-5662-9728-84c9c7592b0a"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+SpecialFunctions = "276daf66-3868-5448-9aa4-cd146d93841b"
