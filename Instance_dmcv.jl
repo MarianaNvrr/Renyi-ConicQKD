@@ -1,4 +1,4 @@
-using ConicQKD # ] add https://github.com/araujoms/ConicQKD.jl.git
+using ConicQKD
 using SpecialFunctions
 using LinearAlgebra
 using JuMP

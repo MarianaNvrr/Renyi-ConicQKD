@@ -1,6 +1,6 @@
 using LinearAlgebra
 using JuMP
-using ConicQKD # ] add https://github.com/araujoms/ConicQKD.jl.git
+using ConicQKD
 using Ket
 import Hypatia
 import Hypatia.Cones

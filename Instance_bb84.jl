@@ -1,11 +1,10 @@
 using LinearAlgebra
 using JuMP
-using ConicQKD # ] add https://github.com/araujoms/ConicQKD.jl.git
+using ConicQKD 
 using Ket
 using Optim
 import Hypatia
 import Hypatia.Cones
-# import JLD2
 using Printf
 using Parameters
 
